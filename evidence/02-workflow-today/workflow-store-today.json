@@ -1,0 +1,78 @@
+{
+  "project": {
+    "name": "A store today, before ORDANX",
+    "client": "Stores and companies",
+    "status": "How it works today",
+    "summary": "How a store keeps its items today without ORDANX. Staff write stock in an Excel sheet, count the shelves by hand, and the owner calls the supplier when something runs low. Customers ask for prices by phone or in person.",
+    "actors": [
+      {"name": "Staff", "role": "Write items in Excel, take items out and count the shelves."},
+      {"name": "Excel sheet", "role": "The store's only record of what it holds."},
+      {"name": "Store owner", "role": "Sees what is low and orders from the supplier."},
+      {"name": "Supplier", "role": "Receives the call or message and delivers."},
+      {"name": "Customer", "role": "Asks for an item or a price."}
+    ],
+    "assumptions": [
+      "One Excel sheet holds the whole store, typed by hand.",
+      "The supplier delivers after the owner calls or messages."
+    ],
+    "open_questions": [
+      "What does a customer do when the item is not in stock?"
+    ],
+    "found_gaps": [
+      "In Stock in and out, an item that is taken may never be written down, so nobody knows who took it.",
+      "In Count and reorder, the Excel number often does not match the shelf.",
+      "In Count and reorder, the owner only learns an item is low when someone counts.",
+      "In A customer asks, a customer can only buy by calling or coming to the store."
+    ]
+  },
+  "parts": [
+    {
+      "title": "Stock in and out",
+      "summary": "Items arrive and are typed into Excel; items taken out are written down, or forgotten.",
+      "lanes": ["Staff", "Excel sheet"],
+      "nodes": [
+        {"id": "start", "type": "start", "lane": "Staff", "title": "Items arrive"},
+        {"id": "type_in", "type": "step", "lane": "Staff", "title": "Types the items in", "detail": "by hand", "result": "New rows in Excel"},
+        {"id": "take", "type": "step", "lane": "Staff", "title": "Takes an item out", "result": "One item fewer on the shelf"},
+        {"id": "written", "type": "decision", "lane": "Staff", "title": "Written down?",
+         "branches": [{"label": "Yes", "to": "update"}, {"label": "No", "to": "forgotten"}]},
+        {"id": "forgotten", "type": "stop", "lane": "Excel sheet", "title": "Forgotten", "detail": "nobody knows who took it"},
+        {"id": "update", "type": "step", "lane": "Excel sheet", "title": "Number changed by hand", "result": "Excel updated"},
+        {"id": "done", "type": "end", "lane": "Excel sheet", "title": "Excel looks right", "to_part": 2}
+      ]
+    },
+    {
+      "title": "Count and reorder",
+      "summary": "Staff count the shelves against Excel; the owner calls the supplier when something is low.",
+      "lanes": ["Staff", "Excel sheet", "Store owner", "Supplier"],
+      "nodes": [
+        {"id": "start", "type": "start", "lane": "Staff", "title": "Count day"},
+        {"id": "count", "type": "step", "lane": "Staff", "title": "Counts the shelf", "detail": "by hand", "result": "A shelf number"},
+        {"id": "match", "type": "decision", "lane": "Excel sheet", "title": "Matches Excel?",
+         "branches": [{"label": "Yes", "to": "low"}, {"label": "No", "to": "mismatch"}]},
+        {"id": "mismatch", "type": "stop", "lane": "Staff", "title": "Numbers differ", "detail": "no one knows why"},
+        {"id": "low", "type": "decision", "lane": "Store owner", "title": "Running low?",
+         "branches": [{"label": "Yes", "to": "call"}, {"label": "No", "to": "fine"}]},
+        {"id": "fine", "type": "end", "lane": "Store owner", "title": "Nothing to order"},
+        {"id": "call", "type": "step", "lane": "Store owner", "title": "Calls the supplier", "detail": "phone or WhatsApp", "result": "An order by phone"},
+        {"id": "deliver", "type": "step", "lane": "Supplier", "title": "Delivers the items", "result": "Items arrive"},
+        {"id": "done", "type": "end", "lane": "Supplier", "title": "New stock arrives", "to_part": 1}
+      ]
+    },
+    {
+      "title": "A customer asks",
+      "summary": "A customer asks staff for an item or a price; staff look it up in Excel.",
+      "lanes": ["Customer", "Staff", "Excel sheet"],
+      "nodes": [
+        {"id": "start", "type": "start", "lane": "Customer", "title": "Wants an item"},
+        {"id": "ask", "type": "step", "lane": "Customer", "title": "Calls or visits", "detail": "asks for a price", "result": "A question"},
+        {"id": "look", "type": "step", "lane": "Staff", "title": "Looks it up", "result": "A row in Excel"},
+        {"id": "have", "type": "decision", "lane": "Excel sheet", "title": "In stock?",
+         "branches": [{"label": "Yes", "to": "tell"}, {"label": "No", "to": "none"}]},
+        {"id": "none", "type": "stop", "lane": "Customer", "title": "Not in stock", "detail": "to confirm"},
+        {"id": "tell", "type": "step", "lane": "Staff", "title": "Gives the price", "result": "The customer knows"},
+        {"id": "done", "type": "end", "lane": "Customer", "title": "Buys in the store"}
+      ]
+    }
+  ]
+}
