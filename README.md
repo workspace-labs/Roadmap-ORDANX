@@ -16,10 +16,10 @@ Built by **Mohammad and his AI agents** at [WorkSpace Labs](https://github.com/w
 
 | | |
 |---|---|
-| **Version** | 5.0.0, installed |
-| **Started** | July 2026 |
-| **Releases so far** | more than 50 |
-| **Runs on** | Mac · Samsung Android tablet |
+| **Version** | 0.1.0, the start of ORDANX for everyone |
+| **Started from** | a private store app Mohammad built for himself |
+| **Runs on today** | Mac · Samsung Android tablet |
+| **Will run on** | iPhone · iPad · Android · Mac · Windows |
 | **Languages** | English · Arabic |
 | **Works** | Private and offline on your device: ready · Online: being built |
 
@@ -51,6 +51,7 @@ The tools for each step are WorkSpace Labs' own skills, and most are public:
 |---|---|---|---|
 | 1 | 4 Dec 2026 | Client meetings 1 and 2: the goal, the people and today's work | [Meeting notes](evidence/01-client-meeting/meetings-1-and-2.md) |
 | 2 | 4 Dec 2026 | Workflow: how a store works today, before ORDANX (3 parts, 4 gaps found) | [Workflow PDF](evidence/02-workflow-today/workflow-store-today.pdf) |
+| 3 | 4 Dec 2026 | Client meeting 3: the needs and the new way. The filled meetings form, meetings 1 to 3 (7 pages) | [Meetings form PDF](evidence/03-client-meetings-form/client-meetings-form-1-to-3.pdf) |
 
 ### How a store works today, before ORDANX
 
@@ -60,7 +61,9 @@ The tools for each step are WorkSpace Labs' own skills, and most are public:
 
 ![Part 2: count and reorder](media/workflow-today-4.png)
 
-## What ORDANX does today
+## What ORDANX starts with
+
+ORDANX began as Mohammad's private store app. These windows are where the journey starts; from 0.1.0 on, every change is shown here, step by step.
 
 | Window | What you do there |
 |---|---|
@@ -79,18 +82,12 @@ The tools for each step are WorkSpace Labs' own skills, and most are public:
 
 | Step | What | Status |
 |---|---|---|
-| 1 | The store app: stock, places, history, labels, backups | ✅ Done |
-| 2 | The full redesign: glass bars, new windows, English and Arabic | ✅ Done |
-| 3 | Tasks, Day plan and Day report | ✅ Done |
-| 4 | Orders by supplier, counts with a check, messages | ✅ Done |
-| 5 | Sign-in on the device, the Samsung tablet app | ✅ Done |
-| 6 | **5.0.0:** a fresh app identity and the final look | ✅ Done |
-| 7 | **This roadmap:** every step of the next stage, with evidence | ⏳ Now |
-| 8 | **Excel:** bring your items in from a spreadsheet, tested from 100 items up | ⏳ Next |
-| 9 | **Check everything:** every window checked before release; clearer cards and text | ⏳ Planned |
-| 10 | **Default pictures:** a drawn picture for each product category | ⏳ Planned |
-| 11 | **Online:** customers see prices and order; staff reorder; automation | ⏳ Planned |
-| 12 | **Apple store** | ⏳ Last |
+| 1 | **This roadmap:** every step, with evidence | ⏳ Now |
+| 2 | **Excel:** bring your items in from a spreadsheet, tested from 100 items up | ⏳ Next |
+| 3 | **Check everything:** every window checked before release; clearer cards and text | ⏳ Planned |
+| 4 | **Default pictures:** a drawn picture for each product category | ⏳ Planned |
+| 5 | **Online:** customers see prices and pre-order; staff reorder; automation | ⏳ Planned |
+| 6 | **Apple store** | ⏳ Last |
 
 ## Promises
 
