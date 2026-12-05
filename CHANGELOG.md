@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.2.2] - 2026-12-05
+
+- Hero picture at the top of the page: the evidence shelf.
+
 ## [0.2.1] - 2026-12-04
 
 - Evidence 3: client meeting 3 and the filled meetings form (meetings 1 to 3).

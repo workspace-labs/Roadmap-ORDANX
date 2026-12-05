@@ -1,5 +1,7 @@
 # Roadmap · ORDANX
 
+![Roadmap ORDANX: how WorkSpace Labs works, step by step. A shelf holding the meeting form, the workflow, the documents, the plan and the app.](media/roadmap-ordanx-hero.jpg)
+
 **A store-keeping app for anyone who keeps a store:** a small shop, a workshop, an office supply room, a club or a home.
 
 **It works both ways:** private on your own device, or online, so customers can see prices and order and suppliers can confirm orders.
