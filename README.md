@@ -54,6 +54,7 @@ The tools for each step are WorkSpace Labs' own skills, and most are public:
 | 1 | 4 Dec 2026 | Client meetings 1 and 2: the goal, the people and today's work | [Meeting notes](evidence/01-client-meeting/meetings-1-and-2.md) |
 | 2 | 4 Dec 2026 | Workflow: how a store works today, before ORDANX (3 parts, 4 gaps found) | [Workflow PDF](evidence/02-workflow-today/workflow-store-today.pdf) |
 | 3 | 4 Dec 2026 | Client meeting 3: the needs and the new way. The filled meetings form, meetings 1 to 3 (7 pages) | [Meetings form PDF](evidence/03-client-meetings-form/client-meetings-form-1-to-3.pdf) |
+| 4 | 5 Dec 2026 | The open questions from meeting 3, answered: what ORDANX will not do, where it runs, sign-in, payments and customers’ data | [Meetings form PDF, pages 6 and 7](evidence/03-client-meetings-form/client-meetings-form-1-to-3.pdf) |
 
 ### How a store works today, before ORDANX
 

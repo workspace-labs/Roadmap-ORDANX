@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.2.3] - 2026-12-05
+
+- Evidence 4: the open questions from meeting 3 are answered, and the meetings form is updated with the answers.
+
 ## [0.2.2] - 2026-12-05
 
 - Hero picture at the top of the page: the evidence shelf.
