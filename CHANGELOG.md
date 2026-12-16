@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.2] - 2026-12-16
+
+- Evidence 6: the app screen wireframes redrawn in the hand-drawn look, to match the decision maps. Same 11 screens, same words; the numbered points are now red circles.
+
 ## [0.4.1] - 2026-12-16
 
 - Evidence 5: the five decision maps redrawn in the hand-drawn look (pen lines on notebook paper, the source of each decision on a strip of tape). Same cards, same links, same words. Added one PDF with all five maps.
