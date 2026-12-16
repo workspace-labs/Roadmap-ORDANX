@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.0] - 2026-12-16
+
+- Evidence 5: decision maps. Every decision so far as cards joined by lines: one map for the whole project, and one each for the meetings, the PRD, the store rules and the TRD (in progress).
+- The whole-project map is shown on the page.
+
 ## [0.2.3] - 2026-12-05
 
 - Evidence 4: the open questions from meeting 3 are answered, and the meetings form is updated with the answers.

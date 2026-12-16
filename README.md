@@ -55,6 +55,13 @@ The tools for each step are WorkSpace Labs' own skills, and most are public:
 | 2 | 4 Dec 2026 | Workflow: how a store works today, before ORDANX (3 parts, 4 gaps found) | [Workflow PDF](evidence/02-workflow-today/workflow-store-today.pdf) |
 | 3 | 4 Dec 2026 | Client meeting 3: the needs and the new way. The filled meetings form, meetings 1 to 3 (7 pages) | [Meetings form PDF](evidence/03-client-meetings-form/client-meetings-form-1-to-3.pdf) |
 | 4 | 5 Dec 2026 | The open questions from meeting 3, answered: what ORDANX will not do, where it runs, sign-in, payments and customers’ data | [Meetings form PDF, pages 6 and 7](evidence/03-client-meetings-form/client-meetings-form-1-to-3.pdf) |
+| 5 | 16 Dec 2026 | Decision maps: every decision so far as cards, joined by lines that say how one led to the next. One map for the whole project, then one each for the meetings, the PRD, the store rules and the TRD (in progress) | [Overview](evidence/05-decision-maps/decision-map-0-overview.png) · [Meetings](evidence/05-decision-maps/decision-map-1-meetings.png) · [PRD](evidence/05-decision-maps/decision-map-2-prd.png) · [Store rules](evidence/05-decision-maps/decision-map-3-store-rules.png) · [TRD](evidence/05-decision-maps/decision-map-4-trd.png) |
+
+### How the decisions connect
+
+Every card is a decision, and every line says why it led to the next. Dashed cards are still open.
+
+![ORDANX decision map: the idea, what it does, how it is built and what that means for release 1](media/decision-map-overview.png)
 
 ### How a store works today, before ORDANX
 
