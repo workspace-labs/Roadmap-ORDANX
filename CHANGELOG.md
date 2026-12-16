@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.0] - 2026-12-16
+
+- Evidence 6: app screen wireframes. The 11 screens release 1 needs, in grey boxes, each tied to its PRD line and check. Shown on the page, with a PDF.
+
 ## [0.3.0] - 2026-12-16
 
 - Evidence 5: decision maps. Every decision so far as cards joined by lines: one map for the whole project, and one each for the meetings, the PRD, the store rules and the TRD (in progress).

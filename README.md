@@ -56,12 +56,21 @@ The tools for each step are WorkSpace Labs' own skills, and most are public:
 | 3 | 4 Dec 2026 | Client meeting 3: the needs and the new way. The filled meetings form, meetings 1 to 3 (7 pages) | [Meetings form PDF](evidence/03-client-meetings-form/client-meetings-form-1-to-3.pdf) |
 | 4 | 5 Dec 2026 | The open questions from meeting 3, answered: what ORDANX will not do, where it runs, sign-in, payments and customers’ data | [Meetings form PDF, pages 6 and 7](evidence/03-client-meetings-form/client-meetings-form-1-to-3.pdf) |
 | 5 | 16 Dec 2026 | Decision maps: every decision so far as cards, joined by lines that say how one led to the next. One map for the whole project, then one each for the meetings, the PRD, the store rules and the TRD (in progress) | [Overview](evidence/05-decision-maps/decision-map-0-overview.png) · [Meetings](evidence/05-decision-maps/decision-map-1-meetings.png) · [PRD](evidence/05-decision-maps/decision-map-2-prd.png) · [Store rules](evidence/05-decision-maps/decision-map-3-store-rules.png) · [TRD](evidence/05-decision-maps/decision-map-4-trd.png) |
+| 6 | 16 Dec 2026 | App screen wireframes: the 11 screens release 1 needs, drawn in grey boxes, each named after the PRD line it serves and the check it must pass | [Page 1](evidence/06-app-screen-wireframes/app-screens-1.png) · [Page 2](evidence/06-app-screen-wireframes/app-screens-2.png) · [PDF](evidence/06-app-screen-wireframes/app-screens-wireframes.pdf) |
 
 ### How the decisions connect
 
 Every card is a decision, and every line says why it led to the next. Dashed cards are still open.
 
 ![ORDANX decision map: the idea, what it does, how it is built and what that means for release 1](media/decision-map-overview.png)
+
+### The screens of release 1, as wireframes
+
+Grey boxes only: what is on each screen and where. The look comes later, from the design brief.
+
+![ORDANX wireframes, page 1: Excel import, stock, alerts, reorder, supplier confirm, customer orders](evidence/06-app-screen-wireframes/app-screens-1.png)
+
+![ORDANX wireframes, page 2: customer shop, automatic replies, customer data, reports and backup, start screen](evidence/06-app-screen-wireframes/app-screens-2.png)
 
 ### How a store works today, before ORDANX
 
