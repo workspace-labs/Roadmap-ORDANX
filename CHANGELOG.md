@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.1] - 2026-12-16
+
+- Evidence 5: the five decision maps redrawn in the hand-drawn look (pen lines on notebook paper, the source of each decision on a strip of tape). Same cards, same links, same words. Added one PDF with all five maps.
+
 ## [0.4.0] - 2026-12-16
 
 - Evidence 6: app screen wireframes. The 11 screens release 1 needs, in grey boxes, each tied to its PRD line and check. Shown on the page, with a PDF.
